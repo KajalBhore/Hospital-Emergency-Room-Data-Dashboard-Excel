@@ -1,0 +1,2 @@
+# Hospital-Emergency-Room-Data-Dashboard-Excel
+Hospital Emergency Room Dashboard Excel: Overview  An interactive Excel dashboard designed to analyze hospital emergency room data and provide insights into patient flow, service efficiency  Gender distribution is nearly balance   Tools Used  Microsoft Excel  Pivot Tables &amp; Charts  Slicers and KPI cards Learnings   data analysis, and visualization.
